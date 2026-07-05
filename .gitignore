@@ -1,0 +1,25 @@
+# Source book PDFs — user-supplied, not tracked
+data/*.pdf
+!data/.gitkeep
+
+# ChromaDB persisted vector store
+chroma_db/
+
+# Local embedding model files (large, downloaded separately)
+models/
+
+# Logs
+logs/
+*.log
+
+# Python / venv / uv
+.venv/
+__pycache__/
+*.pyc
+.python-version
+
+# Environment variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
